@@ -1,50 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>Zajil Kuwait Scrolling Text</title>
-    <link>https://wronee.github.io/zajil-feed/</link>
-    <description>Scrolling messages for Zajil Kuwait</description>
-    <language>en-us</language>
-    <lastBuildDate>Wed, 29 Jan 2026 12:00:00 +0000</lastBuildDate>
+    <title>Zajil Kuwait</title>
+    <description>Scrolling Text</description>
+    <link>https://wronee.github.io/zajil-feed/zajil_feed.xml</link>
 
     <item>
-      <title>Welcome Message 1</title>
+      <title>Welcome to Zajil Kuwait</title>
       <description>Welcome to Zajil Kuwait</description>
-      <link>https://wronee.github.io/zajil-feed/zajil_feed.xml</link>
-      <pubDate>Wed, 29 Jan 2026 12:00:00 +0000</pubDate>
-      <guid>1</guid>
     </item>
 
     <item>
-      <title>Welcome Message 2</title>
-      <description>Experience fast delivery with Zajil Kuwait</description>
-      <link>https://wronee.github.io/zajil-feed/zajil_feed.xml</link>
-      <pubDate>Wed, 29 Jan 2026 12:05:00 +0000</pubDate>
-      <guid>2</guid>
+      <title>Fast Delivery Across Kuwait</title>
+      <description>Fast Delivery Across Kuwait</description>
     </item>
 
     <item>
-      <title>Welcome Message 3</title>
-      <description>Zajil Kuwait – Reliable courier services</description>
-      <link>https://wronee.github.io/zajil-feed/zajil_feed.xml</link>
-      <pubDate>Wed, 29 Jan 2026 12:10:00 +0000</pubDate>
-      <guid>3</guid>
+      <title>Reliable Courier Services</title>
+      <description>Reliable Courier Services</description>
     </item>
 
     <item>
-      <title>Welcome Message 4</title>
-      <description>Your packages, our priority – Zajil Kuwait</description>
-      <link>https://wronee.github.io/zajil-feed/zajil_feed.xml</link>
-      <pubDate>Wed, 29 Jan 2026 12:15:00 +0000</pubDate>
-      <guid>4</guid>
-    </item>
-
-    <item>
-      <title>Welcome Message 5</title>
-      <description>Stay connected with Zajil Kuwait updates</description>
-      <link>https://wronee.github.io/zajil-feed/zajil_feed.xml</link>
-      <pubDate>Wed, 29 Jan 2026 12:20:00 +0000</pubDate>
-      <guid>5</guid>
+      <title>Your Packages, Our Priority</title>
+      <description>Your Packages, Our Priority</description>
     </item>
 
   </channel>
